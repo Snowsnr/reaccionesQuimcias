@@ -38,6 +38,15 @@
         <input type="search" id="buscar" placeholder="Nombre o fórmula, ej. MgO" autocomplete="off">
       </div>
     </header>
+    <section class="tipos" aria-labelledby="titulo-tipos">
+      <h2 id="titulo-tipos">Tipos de reacción</h2>
+      <ul id="tipos">
+        <li><button type="button" data-tipo="Síntesis">Síntesis</button><p>Dos o más reactivos forman un solo producto. Incluye ejemplos de hidratación de óxidos.</p></li>
+        <li><button type="button" data-tipo="Neutralización">Neutralización</button><p>Un ácido o un óxido ácido reacciona con una base. Aquí se forman una sal y agua.</p></li>
+        <li><button type="button" data-tipo="Doble desplazamiento">Doble desplazamiento</button><p>Los compuestos intercambian iones. En estos ejemplos se forma un sólido, llamado precipitado.</p></li>
+        <li><button type="button" data-tipo="Ionización ácida">Ionización ácida</button><p>Un ácido transfiere un protón al agua y se forman iones, entre ellos el hidronio.</p></li>
+      </ul>
+    </section>
     <div class="catalogo">
       <aside class="indice">
         <h2 id="titulo-indice">Familias</h2>
@@ -45,7 +54,7 @@
       </aside>
       <section class="fichas" aria-labelledby="titulo-resultados">
         <div class="encabezado-resultados">
-          <h2 id="titulo-resultados">Todas las reacciones</h2>
+          <h2 id="titulo-resultados" tabindex="-1">Todas las reacciones</h2>
           <p id="cantidad" role="status"></p>
         </div>
         <div id="resultados"></div>

@@ -34,7 +34,7 @@ button, input { font: inherit; }
   background: white;
   padding: .6rem;
 }
-.barra, .portada, .catalogo, .equipo {
+.barra, .portada, .catalogo, .equipo, .tipos {
   padding-inline: max(5vw, calc((100vw - 1260px) / 2));
 }
 .barra {
@@ -80,6 +80,20 @@ h1 em { color: #ff9a86; font-style: normal; }
   color: var(--tinta);
 }
 .consulta input:focus-visible { outline-color: #ffb4a3; }
+.tipos { padding-block: 1.6rem; border-bottom: 1px solid var(--linea); }
+.tipos h2 { margin: 0 0 .8rem; font-size: 1.4rem; }
+.tipos ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .8rem 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tipos li { border-left: 3px solid var(--coral); padding-left: .7rem; }
+.tipos button { border: 1px solid var(--azul); border-radius: 4px; background: transparent; color: var(--azul); padding: .35rem .55rem; font-weight: 700; cursor: pointer; }
+.tipos button:hover { background: var(--azul); color: white; }
+.tipos p { margin: .35rem 0 0; color: var(--suave); font-size: .9rem; line-height: 1.45; }
 .catalogo {
   display: grid;
   grid-template-columns: minmax(11.5rem, 15rem) minmax(0, 1fr);

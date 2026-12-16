@@ -161,5 +161,13 @@ for (const grupo of grupos) {
   for (const subgrupo of grupo.subgrupos) agregarFiltro(subgrupo.id, subgrupo.nombre);
 }
 buscar.addEventListener("input", actualizarResultados);
+for (const boton of document.querySelectorAll("#tipos button")) {
+  boton.addEventListener("click", () => {
+    filtroActivo = "";
+    buscar.value = boton.dataset.tipo;
+    actualizarResultados();
+    titulo.focus();
+  });
+}
 window.addEventListener("pagehide", detenerAudio);
 actualizarResultados();

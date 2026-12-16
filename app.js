@@ -93,9 +93,11 @@ function reproducir(boton, nombre, lectura, transcripcion) {
   motor.speak(voz);
 }
 
-function construirReaccion([nombre, ecuacion, lectura]) {
+function construirReaccion([nombre, ecuacion, lectura, tipo]) {
   const reaccion = crear("article", "", "reaccion");
   const fila = crear("div", "", "fila");
+  const tituloReaccion = crear("div");
+  tituloReaccion.append(crear("h4", nombre), crear("p", "Tipo: " + tipo, "tipo-reaccion"));
   const formula = crear("p", "", "ecuacion");
   escribirEcuacion(formula, ecuacion);
 
@@ -106,7 +108,7 @@ function construirReaccion([nombre, ecuacion, lectura]) {
   audio.setAttribute("aria-label", "Escuchar o detener la lectura de " + nombre);
   audio.setAttribute("aria-pressed", "false");
   audio.addEventListener("click", () => reproducir(audio, nombre, lectura, transcripcion));
-  fila.append(crear("h4", nombre), formula, audio);
+  fila.append(tituloReaccion, formula, audio);
   reaccion.append(fila, transcripcion);
   return reaccion;
 }
@@ -124,8 +126,8 @@ function actualizarResultados() {
   let total = 0;
   const contenido = document.createDocumentFragment();
   for (const grupo of visibles) {
-    const encontradas = grupo.reacciones.filter(([nombre, ecuacion, lectura]) =>
-      [nombre, ecuacion, lectura, grupo.nombre, grupo.familia]
+    const encontradas = grupo.reacciones.filter(([nombre, ecuacion, lectura, tipo]) =>
+      [nombre, ecuacion, lectura, tipo, grupo.nombre, grupo.familia]
         .some(texto => normalizar(texto).includes(consulta))
     );
     if (!encontradas.length) continue;

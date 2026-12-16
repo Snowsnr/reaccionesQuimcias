@@ -131,6 +131,7 @@ h1 em { color: #ff9a86; font-style: normal; }
   padding-block: .9rem;
 }
 .fila h4 { margin: 0; font-size: 1rem; line-height: 1.35; }
+.tipo-reaccion { margin: .25rem 0 0; color: var(--suave); font-size: .82rem; font-weight: 700; line-height: 1.4; }
 .ecuacion { margin: 0; color: var(--azul); font-family: "IBM Plex Mono", ui-monospace, monospace; line-height: 1.6; }
 .ecuacion span { white-space: nowrap; }
 .ecuacion sub, .ecuacion sup { line-height: 0; }

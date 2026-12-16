@@ -94,6 +94,7 @@ h1 em { color: #ff9a86; font-style: normal; }
 .tipos button { border: 1px solid var(--azul); border-radius: 4px; background: transparent; color: var(--azul); padding: .35rem .55rem; font-weight: 700; cursor: pointer; }
 .tipos button:hover { background: var(--azul); color: white; }
 .tipos p { margin: .35rem 0 0; color: var(--suave); font-size: .9rem; line-height: 1.45; }
+.tipos .ejemplo-tipo { color: var(--azul); font-family: ui-monospace, monospace; }
 .catalogo {
   display: grid;
   grid-template-columns: minmax(11.5rem, 15rem) minmax(0, 1fr);

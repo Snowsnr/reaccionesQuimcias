@@ -58,7 +58,7 @@ const grupos = [
         ["Dióxido de selenio", "Se + O2 → SeO2", "El selenio reacciona con oxígeno molecular y forma dióxido de selenio.", "Síntesis"],
       ] },
       { id: "metalicos", nombre: "Óxidos metálicos", descripcion: "Compuestos de oxígeno con un metal.", reacciones: [
-        ["Óxido de magnesio", "2Mg + O2 → 2MgO", "Dos átomos de magnesio reaccionan con oxígeno molecular y forman dos unidades de óxido de magnesio.", "Síntesis"],
+        ["Óxido de magnesio", "2Mg + O2 → 2MgO", "Dos átomos de magnesio reaccionan con oxígeno molecular y forman dos unidades de óxido de magnesio.", "Síntesis y combustión"],
         ["Óxido de zinc", "2Zn + O2 → 2ZnO", "Dos átomos de zinc reaccionan con oxígeno molecular y forman dos unidades de óxido de zinc.", "Síntesis"],
         ["Óxido de hierro (III)", "4Fe + 3O2 → 2Fe2O3", "Cuatro átomos de hierro reaccionan con tres moléculas de oxígeno y forman dos unidades de óxido de hierro tres, también llamado óxido férrico.", "Síntesis"],
         ["Óxido de cobre (I)", "4Cu + O2 → 2Cu2O", "Cuatro átomos de cobre reaccionan con una molécula de oxígeno y forman dos unidades de óxido de cobre uno, también llamado óxido cuproso.", "Síntesis"],

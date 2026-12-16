@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2336c7">
+  <meta name="description" content="Consulta y escucha 40 ecuaciones de Química 1, organizadas por familias y subgrupos.">
+  <title>Reacciones · Química 1</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="iconos/matraz-192.png" type="image/png">
+  <link rel="apple-touch-icon" sizes="180x180" href="iconos/matraz-180.png">
+  <link rel="stylesheet" href="estilos.css">
+  <script defer src="reacciones.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="salto" href="#catalogo">Saltar al catálogo</a>
+  <header class="barra">
+    <a class="marca" href="./index.html"><img src="iconos/matraz-192.png" width="36" height="36" alt=""> Química 1</a>
+  </header>
+  <section class="equipo" aria-labelledby="titulo-equipo">
+    <div>
+      <h2 id="titulo-equipo">Equipo del proyecto</h2>
+      <p>Profesora <strong>Pineda Mayorga Alicia</strong></p>
+    </div>
+    <ul>
+      <li>Lechuga García Ximena Haru</li>
+      <li>Leon Alcibar Santiago</li>
+      <li>Lira Gregorio Suri Fernanda</li>
+      <li>López Castillo Ashley Nicole</li>
+    </ul>
+  </section>
+  <main id="catalogo">
+    <header class="portada">
+      <h1>Reacciones<br><em>químicas.</em></h1>
+      <div class="consulta">
+        <label for="buscar">Buscar en el catálogo</label>
+        <input type="search" id="buscar" placeholder="Nombre o fórmula, ej. MgO" autocomplete="off">
+      </div>
+    </header>
+    <div class="catalogo">
+      <aside class="indice">
+        <h2 id="titulo-indice">Familias</h2>
+        <nav aria-labelledby="titulo-indice" id="filtros"></nav>
+      </aside>
+      <section class="fichas" aria-labelledby="titulo-resultados">
+        <div class="encabezado-resultados">
+          <h2 id="titulo-resultados">Todas las reacciones</h2>
+          <p id="cantidad" role="status"></p>
+        </div>
+        <div id="resultados"></div>
+        <noscript><p>Activa JavaScript para consultar el catálogo.</p></noscript>
+      </section>
+    </div>
+    <p id="estado-audio" class="solo-lectores" role="status"></p>
+  </main>
+</body>
+</html>
